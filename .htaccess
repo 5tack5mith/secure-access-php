@@ -1,0 +1,5 @@
+# Apache 2.4: never serve these files directly.
+<FilesMatch "^(config\.php|database\.sql|README\.md)$">
+    Require all denied
+</FilesMatch>
+Options -Indexes

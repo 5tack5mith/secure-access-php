@@ -1,0 +1,11 @@
+# Secrets and local settings: never commit
+config.php
+
+# Runtime output (local "emails" contain reset codes)
+storage/*.log
+
+# Editor / OS noise
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
